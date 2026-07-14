@@ -26,7 +26,7 @@ use Mojo::File qw(path);
 # 1. Load the local HTML file content
 my $file_path; # = 'check/*.html';
 my $html_content; # = path($file_path)->slurp;
-my @files = glob("check/*");
+my @files = glob("~/Downloads/check/*");
 while (<@files>){
 #	print "Open file: $_\n";
 	$html_content = path($_)->slurp;
